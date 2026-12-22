@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>log</title>
+    <!-- SPA deep-link fallback for static hosts that serve this file for
+         unknown URLs (e.g. GitHub Pages). Remember where the visitor wanted
+         to go, then load the app shell; index.html restores the URL before
+         Vue boots, so /blog/<slug> works as a direct link.
+         Hosts with their own SPA fallback (Vercel, Netlify, Cloudflare
+         Pages, `vite preview`) never serve this file for app routes. -->
+    <script>
+      try {
+        var key = 'spa-redirect-tries'
+        var tries = parseInt(sessionStorage.getItem(key) || '0', 10)
+        if (tries >= 1) {
+          // The app shell itself did not load (site not deployed at the
+          // domain root). Stop bouncing and show a manual link instead.
+          throw new Error('redirect loop')
+        }
+        sessionStorage.setItem(key, String(tries + 1))
+        sessionStorage.setItem(
+          'spa-redirect',
+          location.pathname + location.search + location.hash,
+        )
+        location.replace('/')
+      } catch (e) {
+        document.addEventListener('DOMContentLoaded', function () {
+          document.body.innerHTML =
+            '<p style="font-family: system-ui, sans-serif; padding: 2rem; color: #222">' +
+            'This page could not be found. <a href="/">Go to the homepage</a>.</p>'
+        })
+      }
+    </script>
+  </head>
+  <body>
+    <noscript>
+      <p style="font-family: system-ui, sans-serif; padding: 2rem">
+        This page requires JavaScript.
+        <a href="/">Go to the homepage</a>.
+      </p>
+    </noscript>
+  </body>
+</html>
