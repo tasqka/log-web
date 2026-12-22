@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0d0d0f" />
+    <meta
+      name="description"
+      content="Type what you eat and log's AI instantly tracks calories, macros, and your goals."
+    />
+    <title>log — Food logging that speaks your language.</title>
+    <!-- ?flat pins the hero stage to 1080px so full-page screenshots keep
+         the design's vertical rhythm (dev/testing aid only).
+         ?y=N scrolls to N px after load (dev/testing aid only). -->
+    <script>
+      if (location.search.indexOf('flat') > -1)
+        document.documentElement.classList.add('flat')
+      var ym = location.search.match(/[?&]y=(\d+)/)
+      if (ym)
+        window.addEventListener('load', function () {
+          setTimeout(function () {
+            window.scrollTo(0, parseInt(ym[1], 10))
+          }, 200)
+        })
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

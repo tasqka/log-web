@@ -1,0 +1,45 @@
+log Privacy Policy
+Effective: December 22, 2026. Last Revised: December 22, 2026.
+
+## Introduction
+At log, we believe your health and nutrition data belongs to you. This Privacy Policy explains how log ("log", "we", or "us") collects, uses, and protects information when you use the log iOS app, website, and related services (the "Services").
+
+We want this policy to be straightforward and easy to read. Here is the short version:
+- We collect only the information needed to calculate your targets and estimate your meals.
+- Your meal descriptions are processed to return calories and macros and are never sold to advertisers.
+- You can export or delete your data at any time.
+
+## What Information We Collect
+When you set up log, we ask for basic profile details such as your age, height, weight, activity level, and goal so we can estimate your daily calorie and macro targets.
+
+When you log a meal, we receive the text or voice description you submit so our AI can return estimated calories, protein, carbohydrates, and fats. We may also store basic app diagnostics and crash logs to keep the Services reliable.
+
+## How We Use Your Information
+We use your information strictly to operate and improve log:
+- Calculating personalized daily calorie and macro goals.
+- Estimating nutrition values from plain-language food logs.
+- Syncing your progress, streaks, and settings across your devices.
+- Providing customer support and fixing bugs.
+
+## How We Share Your Information
+We do not sell, rent, or trade your personal or health data. We only share limited data with trusted service providers (such as cloud hosting and AI processing) that help us run log under strict confidentiality obligations.
+
+We may also disclose information if required by law or to protect the safety and rights of our users.
+
+## Health Platform Sync
+If you choose to connect Apple Health or Google Health Connect, data flows according to the permissions you grant. You can revoke access at any time from your device settings.
+
+## How We Protect Your Information
+All data sent between the app and our servers is encrypted in transit using TLS. We apply access controls and regular security reviews to protect stored information.
+
+## Your Rights and Choices
+Depending on where you live, you may have the right to access, correct, export, or delete your personal information. You can manage your logs directly inside the app or contact us to submit a request.
+
+## Changes to This Policy
+We may update this Privacy Policy from time to time as log evolves. When we make material changes, we will update the "Last Revised" date above and notify you in the app or on our website.
+
+## Contact Us
+If you have any questions about this Privacy Policy or your data, email us at support@logapp.com.
+
+Revisions:
+- December 22, 2026

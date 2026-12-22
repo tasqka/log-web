@@ -1,0 +1,45 @@
+log Terms and Conditions
+Effective: December 22, 2026. Last Revised: December 22, 2026.
+
+## Introduction
+Welcome to log. These Terms and Conditions ("Terms") govern your access to and use of the log mobile application, website, and related services (the "Services"). By using log, you agree to these Terms.
+
+## Eligibility
+You must be at least 13 years old (or the minimum age required in your country) to use the Services. If you are under 18, you confirm that you have permission from a parent or legal guardian.
+
+## Health Disclaimer
+log provides AI-powered nutrition and calorie estimates for informational purposes only. The Services are not medical advice and are not intended to diagnose, treat, cure, or prevent any disease.
+
+Always consult a qualified healthcare professional or registered dietitian before making significant changes to your diet, exercise routine, or health goals.
+
+## Accuracy of Estimates
+When you type or speak what you ate, log estimates calories and macronutrients using automated models. Actual nutrition values can vary based on ingredients, brands, cooking methods, and portion sizes.
+
+## Subscriptions and Billing
+Certain features of log may require a paid subscription. Subscriptions are billed through the Apple App Store and renew automatically unless canceled at least 24 hours before the end of the current billing period.
+
+You can manage or cancel your subscription at any time in your App Store account settings. Refund requests are handled directly by Apple according to its refund policies.
+
+## Acceptable Use
+You agree not to misuse the Services. Specifically, you will not:
+- Attempt to reverse engineer, scrape, or disrupt the app or APIs.
+- Use the Services for any unlawful or harmful purpose.
+- Submit malicious content or automated spam.
+
+## Intellectual Property
+The log name, logo, app design, software, and content are owned by log and protected by applicable intellectual property laws. You are granted a limited, personal, non-transferable license to use the app.
+
+## Termination
+You may stop using log and delete your data at any time. We may suspend or terminate access to the Services if you materially violate these Terms.
+
+## Limitation of Liability
+To the fullest extent permitted by law, log is provided "as is" without warranties of any kind. We are not liable for any indirect, incidental, or consequential damages arising from your use of the Services.
+
+## Changes to These Terms
+We may update these Terms from time to time. Continued use of log after changes are posted constitutes your acceptance of the revised Terms.
+
+## Contact Us
+Questions about these Terms can be sent to support@logapp.com.
+
+Revisions:
+- December 22, 2026
