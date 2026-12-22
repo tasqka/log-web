@@ -1,4 +1,4 @@
-# log web
+# log — marketing site
 
 The public website for **log**, the type-what-you-ate AI food tracker: home page, blog with full essay articles, about, and legal pages.
 
